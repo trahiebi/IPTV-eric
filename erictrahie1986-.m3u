@@ -965,3 +965,6 @@ http://iptv.am000.tv:8000/live/add17/add17/634.ts
 #EXTINF:-1,FR:BEINSPORT-16
 http://iptv.am000.tv:8000/live/add17/add17/635.ts
 
+#EXTINF:-1,SkySport-1
+http://iptv.am000.tv:8000/live/add17/add17/443.ts
+

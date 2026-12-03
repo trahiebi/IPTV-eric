@@ -59,6 +59,9 @@ https://stream.berosat.live/hls/champion-tv/champion-tv.m3u8
 #EXTINF:-1 tvg-id="EdenTV.bj@SD" tvg-logo="https://i.imgur.com/4ClnG0x.png" group-title="General",Eden TV (540p) [Not 24/7]
 https://rtmp.edentv.bj/hls/stream.m3u8
 
+#EXTINF:-1,AL-JAZEERA
+http://iptv.am000.tv:8000/live/add17/add17/87.ts
+
 #EXTINF:-1 tvg-id="2MMonde.ma@SD" tvg-logo="https://i.imgur.com/MvpntzA.png" http-referrer="http://www.radio2m.ma/" http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:134.0) Gecko/20100101 Firefox/134.0" group-title="General",2M Monde (360p)
 #EXTVLCOPT:http-referrer=http://www.radio2m.ma/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:134.0) Gecko/20100101 Firefox/134.0
@@ -470,6 +473,9 @@ https://r.eu.cdn-redge.media/livehls/oeu/mt/live/science_et_vie/live.livx/playli
 #EXTINF:-1 tvg-id="PlutoTVHistoire.de@FR" tvg-logo="https://images.pluto.tv/channels/611e771e2f5f180007002224/colorLogoPNG.png" group-title="Documentary",Pluto TV Histoire (720p)
 https://jmp2.uk/plu-611e771e2f5f180007002224.m3u8
 
+#EXTINF:-1,OSN-NATGEOWILD
+http://iptv.am000.tv:8000/live/add17/add17/626.ts
+
 #EXTINF:-1 tvg-id="Animaux.fr@SD" tvg-logo="https://i.imgur.com/FM9FVAG.png" group-title="Education",Animaux (720p)
 https://r.eu.cdn-redge.media/livehls/oeu/mt/live/animaux/live.livx/playlist.m3u8
 
@@ -518,6 +524,9 @@ https://r.eu.cdn-redge.media/livehls/oeu/mt/live/novo_19/live.livx/playlist.m3u8
 
 #EXTINF:-1 tvg-id="Gabon24.af" tvg-name="Gabon 24 (GA)" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/1/19/LOGO-REGI-MULTIMEDIA-_copie.png" tvg-country="Gabon" group-title="01. TNT-Top",Gabon 24 (GA)
 https://tvradiozap.eu/951
+
+#EXTINF:-1,TNNTunisia
+http://iptv.am000.tv:8000/live/add17/add17/112.ts
 
 #EXTINF:-1 tvg-id="" tvg-name="Gabon Culture (GA)" tvg-logo="https://thumb.canalplus.pro/bran/unsafe/842x/filters:quality(%7BimageQualityPercentage%7D)/image/68743b76f340d/uploads/media/GABON_CULTURE_640x480.png" tvg-country="Gabon" group-title="01. TNT-Top",Gabon Culture (GA)
 https://tvradiozap.eu/1428
@@ -899,4 +908,60 @@ http://45.170.130.224:8000/play/a020/index.m3u8
 #EXTINF:-1 tvg-id="WinPlusFutbol.co@SD" tvg-logo="https://i.imgur.com/0UN87vB.png" group-title="Sports",Win+ Futbol (1080p)
 http://181.78.12.119:16123/play/ch19/index.m3u8
 
+#EXTINF:-1,beINSports-fr1
+http://iptv.am000.tv:8000/live/add17/add17/16.ts
+
+#EXTINF:-1,beINSports-fr2
+http://iptv.am000.tv:8000/live/add17/add17/17.ts
+
+#EXTINF:-1,BEINSPORTS-FR3
+http://iptv.am000.tv:8000/live/add17/add17/566.ts
+
+#EXTINF:-1,BeinSport-Sd1
+http://iptv.am000.tv:8000/live/add17/add17/293.ts
+
+#EXTINF:-1,BeinSport-Sd2
+http://iptv.am000.tv:8000/live/add17/add17/294.ts
+
+#EXTINF:-1,BeinSport-Sd3
+http://iptv.am000.tv:8000/live/add17/add17/295.ts
+
+#EXTINF:-1,BeinSport-Sd4
+http://iptv.am000.tv:8000/live/add17/add17/296.ts
+
+#EXTINF:-1,BeinSport-Sd5
+http://iptv.am000.tv:8000/live/add17/add17/297.ts
+
+#EXTINF:-1,BeinSport-Sd6
+http://iptv.am000.tv:8000/live/add17/add17/298.ts
+
+#EXTINF:-1,BeinSport-Sd7
+http://iptv.am000.tv:8000/live/add17/add17/299.ts
+
+#EXTINF:-1,BeinSport-Sd8
+http://iptv.am000.tv:8000/live/add17/add17/300.ts
+
+#EXTINF:-1,BeinSport-Sd9
+http://iptv.am000.tv:8000/live/add17/add17/301.ts
+
+#EXTINF:-1,BeinSport-Sd10
+http://iptv.am000.tv:8000/live/add17/add17/302.ts
+
+#EXTINF:-1,EN:BeinSport-11
+http://iptv.am000.tv:8000/live/add17/add17/575.ts
+
+#EXTINF:-1,EN:BeinSport-12
+http://iptv.am000.tv:8000/live/add17/add17/577.ts
+
+#EXTINF:-1,FR:BEINSPORT-13
+http://iptv.am000.tv:8000/live/add17/add17/632.ts
+
+#EXTINF:-1,FR:BEINSPORT-14
+http://iptv.am000.tv:8000/live/add17/add17/633.ts
+
+#EXTINF:-1,FR:BEINSPORT-15
+http://iptv.am000.tv:8000/live/add17/add17/634.ts
+
+#EXTINF:-1,FR:BEINSPORT-16
+http://iptv.am000.tv:8000/live/add17/add17/635.ts
 
